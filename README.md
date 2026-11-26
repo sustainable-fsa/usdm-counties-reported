@@ -221,7 +221,7 @@ ggplot(counties) +
 
 <img src="./example-1.png" alt="" style="display: block; margin: auto;" />
 
-Latest USDM map date: **November 17, 2026**
+Latest USDM map date: **November 24, 2026**
 
 ------------------------------------------------------------------------
 
